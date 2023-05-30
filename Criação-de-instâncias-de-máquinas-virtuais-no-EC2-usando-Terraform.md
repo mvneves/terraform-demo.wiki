@@ -102,6 +102,18 @@ Você pode verificar os recursos criados no console AWS ou executando o seguinte
 terraform show
 ```
 
+
+Será criado um arquivo `tf-key-pair.pem` no diretório local. Você pode utilizá-lo para conectar na VM criada da seguinte forma:
+```
+ssh -i tf-key-pair.pem ubuntu@public_ip
+```
+
+Substituia public_ip pelo IP publico da VM. Para obter o endereço IP publico da VM criada, utilize o comando:
+```
+terraform show | grep public_ip
+```
+
+
 ## Destruindo a infraestrutura criada
 
 Para destruir os recursos criados, execute o comando "terraform destroy". Isso excluirá a instância EC2 e quaisquer outros recursos criados:
