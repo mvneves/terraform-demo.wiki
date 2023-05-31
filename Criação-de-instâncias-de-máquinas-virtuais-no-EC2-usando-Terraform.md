@@ -30,7 +30,7 @@ Aternativamente, pode-se configurar através de variáveis de ambiente no termin
 export AWS_ACCESS_KEY_ID="my-access-key"
 export AWS_SECRET_ACCESS_KEY="my-secret-key"
 export AWS_SESSION_TOKEN="my-session-token"
-export AWS_REGION="us-west-1"
+export AWS_REGION="us-east-1"
 ```
 
 Para começar, crie uma pasta para armazenar seus arquivos de configuração do Terraform. Neste exemplo, criaremos uma pasta chamada "meu_projeto_terraform":
