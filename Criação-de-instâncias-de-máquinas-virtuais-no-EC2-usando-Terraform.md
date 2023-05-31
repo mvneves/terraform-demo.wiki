@@ -33,7 +33,7 @@ export AWS_SESSION_TOKEN="my-session-token"
 export AWS_REGION="us-east-1"
 ```
 
-Para começar, crie uma pasta para armazenar seus arquivos de configuração do Terraform. Neste exemplo, criaremos uma pasta chamada "meu_projeto_terraform":
+Para começar, crie uma pasta para armazenar seus arquivos de configuração do Terraform. Neste exemplo, criaremos uma pasta chamada "projeto_terraform":
 
 ### Criar repositório de projeto
 
@@ -82,7 +82,7 @@ resource "aws_instance" "example" {
 }
 ```
 
-Neste exemplo, estamos usando o provedor AWS (Amazon Web Services) e criando uma instância EC2 (Elastic Compute Cloud) na região "us-west-1" com o tipo "t2.micro".
+Neste exemplo, estamos usando o provedor AWS (Amazon Web Services) e criando uma instância EC2 (Elastic Compute Cloud) na região "us-east-1" com o tipo "t2.micro".
  
 ## Inicializando o Terraform
 
@@ -108,7 +108,7 @@ git add main.tf
 git commit -m "Initial commit"
 ```
 
-Antes de aplicar as mudanças, você pode verificar o plano de execução do Terraform com o comando "terraform plan". Isso exibirá as mudanças que serão feitas na sua infraestrutura:
+Antes de aplicar as mudanças, você pode verificar o plano de execução do Terraform com o comando `terraform plan`. Isso exibirá as mudanças que serão feitas na sua infraestrutura:
 
 ```
 terraform plan
@@ -116,7 +116,7 @@ terraform plan
 
 ## Aplicando a configuração do Terraform
 
-Para aplicar as mudanças, execute o comando "terraform apply". Este comando criará a instância EC2 na sua conta AWS:
+Para aplicar as mudanças, execute o comando `terraform apply`. Este comando criará a instância EC2 na sua conta AWS:
 
 ```
 terraform apply
@@ -147,10 +147,9 @@ Substituia public_ip pelo IP publico da VM. Para obter o endereço IP publico da
 terraform show | grep public_ip
 ```
 
-
 ## Destruindo a infraestrutura criada
 
-Para destruir os recursos criados, execute o comando "terraform destroy". Isso excluirá a instância EC2 e quaisquer outros recursos criados:
+Para destruir os recursos criados, execute o comando `terraform destroy`. Isso excluirá a instância EC2 e quaisquer outros recursos criados:
 
 ```
 terraform destroy
