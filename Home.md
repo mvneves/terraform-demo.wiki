@@ -1,4 +1,4 @@
-Bem vindos à wiki do hands-on Amazon Web Services (AWS)!
+Bem vindos à wiki do hands-on Terraform!
 
 ***
 Tabela de Conteúdo:
