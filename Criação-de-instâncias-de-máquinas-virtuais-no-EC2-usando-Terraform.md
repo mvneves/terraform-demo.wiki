@@ -21,6 +21,7 @@ Ou siga as instruções oficiais para instalar o Terraform no seu sistema operac
 Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/LMS_Login).
 
 ```
+sudo apt-get install awscli
 aws configure
 ```
 
@@ -79,6 +80,12 @@ resource "aws_instance" "example" {
 
 Neste exemplo, estamos usando o provedor AWS (Amazon Web Services) e criando uma instância EC2 (Elastic Compute Cloud) na região "us-west-1" com o tipo "t2.micro".
 
+Commitar o arquivo no repositório Git:
+```
+git add main.tf
+git commit -m "Initial commit"
+```
+ 
 ## Inicializando o Terraform
 
 No diretório do projeto, execute o seguinte comando para inicializar o Terraform:
