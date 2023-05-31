@@ -16,11 +16,30 @@ Ou siga as instruções oficiais para instalar o Terraform no seu sistema operac
 
 ## Configuração do ambiente
 
-Para começar, crie uma pasta para armazenar seus arquivos de configuração do Terraform. Neste exemplo, criaremos uma pasta chamada "meu_projeto_terraform":
+### Configurar as credenciais de acesso AWS
+
+Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/LMS_Login).
 
 ```
-mkdir meu_projeto_terraform
-cd meu_projeto_terraform
+aws configure
+```
+
+Aternativamente, pode-se configurar através de variáveis de ambiente no terminal:
+```
+export AWS_ACCESS_KEY_ID="my-access-key"
+export AWS_SECRET_ACCESS_KEY="my-secret-key"
+export AWS_SESSION_TOKEN="my-session-token"
+export AWS_REGION="us-west-1"
+```
+
+Para começar, crie uma pasta para armazenar seus arquivos de configuração do Terraform. Neste exemplo, criaremos uma pasta chamada "meu_projeto_terraform":
+
+### Criar repositório de projeto
+
+```
+mkdir projeto_terraform
+cd projeto_terraform
+git init
 ```
 
 ## Criando um arquivo de configuração Terraform
@@ -82,22 +101,6 @@ Antes de aplicar as mudanças, você pode verificar o plano de execução do Ter
 
 ```
 terraform plan
-```
-
-## Configurar as credenciais de acesso AWS
-
-Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/LMS_Login).
-
-```
-aws configure
-```
-
-Aternativamente, pode-se configurar através de variáveis de ambiente no terminal:
-```
-export AWS_ACCESS_KEY_ID="my-access-key"
-export AWS_SECRET_ACCESS_KEY="my-secret-key"
-export AWS_SESSION_TOKEN="my-session-token"
-export AWS_REGION="us-west-1"
 ```
 
 ## Aplicando a configuração do Terraform
