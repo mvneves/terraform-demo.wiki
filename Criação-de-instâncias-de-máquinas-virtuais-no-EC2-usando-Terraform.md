@@ -84,6 +84,22 @@ Antes de aplicar as mudanças, você pode verificar o plano de execução do Ter
 terraform plan
 ```
 
+## Configurar as credenciais de acesso AWS
+
+Configurar AWS CLI usando as credencias disponibilizadas no ambiente do [AWS Academy](https://www.awsacademy.com/LMS_Login).
+
+```
+aws configure
+```
+
+Aternativamente, pode-se configurar através de variáveis de ambiente no terminal:
+```
+export AWS_ACCESS_KEY_ID="my-access-key"
+export AWS_SECRET_ACCESS_KEY="my-secret-key"
+export AWS_SESSION_TOKEN="my-session-token"
+export AWS_REGION="us-west-1"
+```
+
 ## Aplicando a configuração do Terraform
 
 Para aplicar as mudanças, execute o comando "terraform apply". Este comando criará a instância EC2 na sua conta AWS:
@@ -93,6 +109,11 @@ terraform apply
 ```
 
 Confirme a ação digitando "yes" quando solicitado.
+
+Verificar os arquivos que foram criados no diretório local:
+```
+ls -la
+```
 
 ## Verificando os recursos criados
 
