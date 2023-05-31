@@ -96,7 +96,7 @@ Este comando baixa o provedor necessário (neste caso, o provedor AWS) e cria um
 
 ## Verificando a configuração do Terraform
 
-A qualquer momento você pode validar o conteúdo dos arquivos de descrição da infraestrutura.
+A qualquer momento você pode validar o conteúdo dos arquivos de descrição da infraestrutura utilizando o comando `terraform validate`.
 
 ```
 terraform validate
