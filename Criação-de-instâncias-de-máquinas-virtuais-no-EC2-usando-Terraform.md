@@ -40,6 +40,10 @@ Para começar, crie uma pasta para armazenar seus arquivos de configuração do 
 ```
 mkdir projeto_terraform
 cd projeto_terraform
+```
+
+Iniciar repostório Git para versionar a infraestrutura:
+```
 git init
 ```
 
@@ -79,12 +83,6 @@ resource "aws_instance" "example" {
 ```
 
 Neste exemplo, estamos usando o provedor AWS (Amazon Web Services) e criando uma instância EC2 (Elastic Compute Cloud) na região "us-west-1" com o tipo "t2.micro".
-
-Commitar o arquivo no repositório Git:
-```
-git add main.tf
-git commit -m "Initial commit"
-```
  
 ## Inicializando o Terraform
 
@@ -102,6 +100,12 @@ A qualquer momento você pode validar o conteúdo dos arquivos de descrição da
 
 ```
 terraform validate
+```
+
+Depois validado, pode-se commitar o arquivo no repositório Git:
+```
+git add main.tf
+git commit -m "Initial commit"
 ```
 
 Antes de aplicar as mudanças, você pode verificar o plano de execução do Terraform com o comando "terraform plan". Isso exibirá as mudanças que serão feitas na sua infraestrutura:
@@ -132,7 +136,6 @@ Você pode verificar os recursos criados no console AWS ou executando o seguinte
 ```
 terraform show
 ```
-
 
 Será criado um arquivo `tf-key-pair.pem` no diretório local. Você pode utilizá-lo para conectar na VM criada da seguinte forma:
 ```
